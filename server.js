@@ -27,4 +27,8 @@ app.get("/calculate",(req, res, next) => {
 	res.json(result);
 })
 
+app.get("/", (req, res) => {
+	res.redirect("/champions.html?mode=champions");
+})
+
 app.use(express.static('dist'))
