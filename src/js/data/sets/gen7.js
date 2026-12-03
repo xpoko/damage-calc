@@ -1489,6 +1489,7 @@ var SETDEX_SM = {
     "UU Bulky Swords Dance": {"ability":"Technician","item":"Buginium Z","nature":"Adamant","evs":{"hp":248,"at":16,"df":144,"sd":96,"sp":4},"moves":["U-turn","Bullet Punch","Swords Dance","Roost"]},
     "UU Offensive Swords Dance": {"ability":"Technician","item":"Fightinium Z","nature":"Adamant","evs":{"hp":252,"at":204,"df":48,"sp":4},"moves":["Bullet Punch","Superpower","Roost","Swords Dance"]},
     "UU Choice Scarf": {"ability":"Technician","item":"Choice Scarf","nature":"Jolly","evs":{"hp":40,"at":252,"sp":216},"moves":["U-turn","Bullet Punch","Pursuit","Superpower"]},
+    "UU Assault Vest": {"ability":"Technician","item":"Assault Vest","nature":"Adamant","evs":{"hp":112,"at":252,"sd":120,"sp":24},"moves":["Bullet Punch","U-turn","Superpower","Pursuit"]},
     "Doubles OU Bulky Attacker": {"ability":"Light Metal","item":"Scizorite","nature":"Adamant","evs":{"hp":252,"at":136,"sd":36,"sp":84},"moves":["Bullet Punch","Bug Bite","Swords Dance","Protect"]},
     "Battle Spot Singles Swords Dance": {"level":50,"ability":"Technician","item":"Scizorite","nature":"Adamant","evs":{"hp":252,"at":116,"df":20,"sd":116,"sp":4},"moves":["Swords Dance","Bullet Punch","U-turn","Roost"]},
     "Monotype Offensive Swords Dance (Bug)": {"ability":"Light Metal","item":"Scizorite","nature":"Adamant","evs":{"at":252,"df":4,"sp":252},"moves":["Swords Dance","Bullet Punch","Bug Bite","Superpower"]},
@@ -2851,7 +2852,7 @@ var SETDEX_SM = {
     "PU Showdown Usage": {"ability":"Sand Stream","item":"Eviolite","nature":"Impish","evs":{"hp":252,"at":4,"df":252},"moves":["Stealth Rock","Slack Off","Whirlwind","Earthquake"]}
   },
   "Hippowdon": {
-    "OU Physically Defensive": {"ability":"Sand Stream","item":"Leftovers","nature":"Impish","evs":{"hp":252,"df":112,"sd":144},"moves":["Stealth Rock","Earthquake","Slack Off","Whirlwind"]},
+    "OU Defensive": {"ability":"Sand Stream","item":"Leftovers","nature":"Impish","evs":{"hp":252,"df":112,"sd":144},"moves":["Stealth Rock","Earthquake","Slack Off","Toxic"]},
     "UU Mixed Wall": {"ability":"Sand Stream","item":"Leftovers","nature":"Impish","evs":{"hp":252,"df":80,"sd":176},"moves":["Stealth Rock","Earthquake","Slack Off","Toxic"]},
     "Battle Spot Singles Physically Defensive": {"level":50,"ability":"Sand Stream","item":"Rocky Helmet","nature":"Impish","evs":{"hp":252,"at":4,"df":252},"moves":["Earthquake","Slack Off","Ice Fang","Yawn"]},
     "Battle Spot Singles Yawn + Stealth Rock": {"level":50,"ability":"Sand Stream","item":"Figy Berry","nature":"Careful","evs":{"hp":252,"df":4,"sd":252},"moves":["Yawn","Stealth Rock","Earthquake","Whirlwind"]},
@@ -3065,7 +3066,7 @@ var SETDEX_SM = {
     "UU Nasty Plot": {"ability":"Levitate","item":"Adrenaline Orb","nature":"Timid","evs":{"df":4,"sa":252,"sp":252},"moves":["Nasty Plot","Psyshock","Flamethrower","Dazzling Gleam"]},
     "UU Suicide Lead": {"ability":"Levitate","item":"Focus Sash","nature":"Jolly","evs":{"at":252,"sa":4,"sp":252},"moves":["Stealth Rock","Explosion","Taunt","Knock Off"]},
     "UU Dual Screens": {"ability":"Levitate","item":"Light Clay","nature":"Jolly","evs":{"df":252,"sd":40,"sp":216},"moves":["Reflect","Light Screen","Taunt","U-turn"]},
-    "OU Showdown Usage": {"ability":"Levitate","item":"Focus Sash","nature":"Jolly","evs":{"at":252,"df":4,"sp":252},"moves":["Stealth Rock","Explosion","Taunt","Knock Off"]}
+    "OU Showdown Usage": {"ability":"Levitate","item":"Focus Sash","nature":"Jolly","evs":{"at":252,"df":4,"sp":252},"moves":["Stealth Rock","Taunt","Explosion","Knock Off"]}
   },
   "Dialga": {
     "Ubers Offensive Utility": {"ability":"Pressure","item":"Life Orb","nature":"Modest","ivs":{"at":0},"evs":{"hp":104,"sa":252,"sp":152},"moves":["Stealth Rock","Draco Meteor","Fire Blast","Thunder"]}
@@ -4719,7 +4720,7 @@ var SETDEX_SM = {
     "OU Dragon Dance": {"ability":"Bulletproof","item":"Groundium Z","nature":"Jolly","evs":{"at":252,"sd":4,"sp":252},"moves":["Dragon Dance","Close Combat","Ice Punch","Earthquake"]},
     "OU Specially Defensive": {"ability":"Bulletproof","item":"Leftovers","nature":"Careful","evs":{"hp":248,"sd":196,"sp":64},"moves":["Stealth Rock","Drain Punch","Protect","Toxic"]},
     "OU Belly Drum": {"ability":"Bulletproof","item":"Salac Berry","nature":"Jolly","evs":{"hp":52,"at":204,"sp":252},"moves":["Belly Drum","Substitute","Drain Punch","Thunder Punch"]},
-    "Doubles OU Clangorous Soulblaze": {"ability":"Soundproof","item":"Kommonium Z","nature":"Timid","evs":{"at":4,"sa":252,"sp":252},"moves":["Clanging Scales","Flamethrower","Substitute","Protect"]},
+    "Doubles OU Clangorous Soulblaze": {"ability":"Soundproof","item":"Kommonium Z","nature":"Timid","evs":{"hp":4,"sa":252,"sp":252},"moves":["Clanging Scales","Flamethrower","Substitute","Protect"]},
     "VGC 2019 Clangorous Soulblaze": {"level":50,"ability":"Overcoat","item":"Kommonium Z","nature":"Modest","evs":{"hp":52,"df":4,"sa":220,"sd":4,"sp":228},"moves":["Clanging Scales","Focus Blast","Substitute","Protect"]},
     "Monotype Mixed Setup Sweeper (Dragon)": {"ability":"Soundproof","item":"Kommonium Z","nature":"Naive","evs":{"at":4,"sa":252,"sp":252},"moves":["Clanging Scales","Drain Punch","Flamethrower","Taunt"]},
     "Monotype Dragon Dance (Dragon)": {"ability":"Soundproof","item":"Kommonium Z","nature":"Naive","evs":{"at":252,"df":4,"sp":252},"moves":["Clanging Scales","Dragon Dance","Close Combat","Earthquake"]},

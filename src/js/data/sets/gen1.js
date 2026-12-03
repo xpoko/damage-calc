@@ -327,7 +327,7 @@ var SETDEX_RBY = {
     "PU Swords Dance": {"moves":["Swords Dance","Body Slam","Hyper Beam","Crabhammer"]},
     "ZU Swords Dance": {"moves":["Swords Dance","Body Slam","Hyper Beam","Crabhammer"]},
     "Tradebacks OU Swords Dance": {"moves":["Swords Dance","Hyper Beam","Body Slam","Crabhammer"]},
-    "NU Showdown Usage": {"moves":["Hyper Beam","Swords Dance","Body Slam","Crabhammer"]}
+    "NU Showdown Usage": {"moves":["Crabhammer","Body Slam","Hyper Beam","Swords Dance"]}
   },
   "Voltorb": {
     "LC Fast Attacker": {"level":5,"moves":["Thunderbolt","Thunder Wave","Take Down","Explosion"]}
@@ -427,6 +427,7 @@ var SETDEX_RBY = {
   },
   "Mr. Mime": {
     "NU Support": {"moves":["Thunder Wave","Psychic","Thunderbolt","Seismic Toss"]},
+    "NU Standard": {"moves":["Psychic","Thunderbolt","Seismic Toss","Thunder Wave"]},
     "Tradebacks OU Hypnosis": {"moves":["Hypnosis","Thunderbolt","Psychic","Seismic Toss"]}
   },
   "Scyther": {
@@ -449,7 +450,6 @@ var SETDEX_RBY = {
   "Pinsir": {
     "OU Swords Dance": {"moves":["Swords Dance","Hyper Beam","Slash","Submission"]},
     "PU Swords Dance": {"moves":["Swords Dance","Slash","Hyper Beam","Seismic Toss"]},
-    "ZU Swords Dance": {"moves":["Swords Dance","Hyper Beam","Slash","Submission"]},
     "UU Showdown Usage": {"moves":["Swords Dance","Hyper Beam","Seismic Toss","Body Slam"]},
     "Tradebacks OU Showdown Usage": {"moves":["Bind","Hyper Beam","Swords Dance","Slash"]}
   },
